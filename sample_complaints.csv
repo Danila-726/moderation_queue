@@ -1,0 +1,4 @@
+complaint_id,publication_id,reporter_id,category,submitted_at
+1001,101,2,spam,2026-11-29T09:00:00+03:00
+1002,102,3,insult,2026-11-29T09:05:00+03:00
+1003,101,3,personal_data,2026-11-29T09:10:00+03:00
