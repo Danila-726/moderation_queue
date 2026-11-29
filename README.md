@@ -1,7 +1,3 @@
-(
-  cd '/Users/base/Desktop/mirea/5_semester/УП/lp_practise/moderation_queue' || exit 1
-  set -o noclobber
-  cat > README.md <<'EOF'
 # Очередь модерации жалоб
 
 Учебная практика ИСППР (09.03.04), вариант 6.
@@ -27,5 +23,3 @@
 
 Модератор проверяет публикацию и жалобы, принимает решение
 и фиксирует результат рассмотрения.
-EOF
-)
